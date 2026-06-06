@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PassConnectMesh - Support</title>
+<style>
+:root { --cream: #FBF7F0; --coal: #2A2522; --amber: #F4A340; --sage: #7AA88C; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--coal);
+  line-height: 1.65;
+  padding: 48px 24px 96px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+h1 { font-weight: 500; font-style: italic; font-size: 32px; margin-bottom: 16px; }
+h2 { font-size: 22px; font-weight: 600; margin: 36px 0 12px; }
+h3 { font-size: 17px; font-weight: 600; margin: 20px 0 6px; }
+p, li { font-size: 17px; margin-bottom: 12px; }
+ul { padding-left: 24px; }
+a { color: var(--coal); border-bottom: 2px solid var(--amber); text-decoration: none; }
+.home { font-size: 14px; margin-bottom: 24px; display: inline-block; }
+code { background: #ECE3D3; padding: 2px 6px; border-radius: 4px; font-size: 15px; }
+</style>
+</head>
+<body>
+<a class="home" href="index.html">&larr; Back</a>
+<h1>Support</h1>
+
+<h2>Contact</h2>
+<p>For all questions, bug reports, and feedback: <a href="mailto:passconnect-support@lichi.su">passconnect-support@lichi.su</a></p>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Install PassConnectMesh from TestFlight or the App Store.</li>
+  <li>On first launch you'll see a single "Connect" button.</li>
+  <li>Tap the server card → paste a <code>bonding://...</code> connection URI obtained from your administrator, or enter server details manually.</li>
+  <li>Tap Connect. The system VPN prompt will appear once — allow it.</li>
+</ol>
+
+<h2>Common questions</h2>
+
+<h3>How do I get a connection URI?</h3>
+<p>Your administrator generates one in the PassConnect web dashboard and shares it with you. The URI starts with <code>bonding://</code>.</p>
+
+<h3>Why does the app ask for VPN permission?</h3>
+<p>iOS and macOS require explicit user consent before any app can route system network traffic. This is a one-time prompt from the operating system, not from the app.</p>
+
+<h3>What happens if my network changes (Wi-Fi to cellular)?</h3>
+<p>The app detects interface changes and re-binds its sockets without disconnecting your session. You should see no visible drop.</p>
+
+<h3>Connection won't establish</h3>
+<ul>
+  <li>Check that the URI is valid and not expired.</li>
+  <li>Verify your device has internet on at least one interface.</li>
+  <li>Restart the app.</li>
+</ul>
+
+<h3>How do I uninstall completely?</h3>
+<p>Delete the app from your home screen. iOS will remove the app, its data, and the VPN profile. On macOS, drag PassConnectMesh from Applications to the Trash.</p>
+</body>
+</html>

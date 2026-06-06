@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PassConnectMesh - Privacy Policy</title>
+<style>
+:root { --cream: #FBF7F0; --coal: #2A2522; --amber: #F4A340; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--coal);
+  line-height: 1.65;
+  padding: 48px 24px 96px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+h1 { font-weight: 500; font-style: italic; font-size: 32px; margin-bottom: 8px; }
+h2 { font-size: 22px; font-weight: 600; margin: 36px 0 12px; }
+h3 { font-size: 17px; font-weight: 600; margin: 20px 0 8px; }
+p, li { font-size: 17px; margin-bottom: 12px; }
+ul { padding-left: 24px; }
+a { color: var(--coal); border-bottom: 2px solid var(--amber); text-decoration: none; }
+a:hover { color: var(--amber); }
+.updated { color: #6B6663; font-size: 14px; margin-bottom: 32px; }
+.home { font-size: 14px; margin-bottom: 24px; display: inline-block; }
+</style>
+</head>
+<body>
+<a class="home" href="index.html">&larr; Back</a>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: 2026-06-06</p>
+
+<p>PassConnectMesh ("the app") is a VPN client. This policy explains what data the app handles and how.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>We do not collect, transmit, sell, share, or store any personal data on our servers.</li>
+  <li>The app does not include analytics, advertising, or third-party tracking SDKs.</li>
+  <li>All data the app handles stays on your device or transits the VPN tunnel you yourself configure.</li>
+</ul>
+
+<h2>Data the app processes</h2>
+
+<h3>Network traffic</h3>
+<p>The app routes your device's network traffic through a VPN tunnel to a server endpoint that you configure. We do not operate, monitor, or have access to that server unless you choose to use one we run for you personally. Traffic is end-to-end encrypted between your device and the configured server using AES-256-GCM.</p>
+
+<h3>Configuration data</h3>
+<p>Connection URIs, server addresses, credentials, and preferences are stored locally in the app's private container and the App Group shared container (so the Network Extension can access them). They never leave your device unless you export them yourself.</p>
+
+<h3>Crash reports</h3>
+<p>The app does not send crash reports to us. If you opt in to Apple's TestFlight or App Store crash reporting in iOS/macOS settings, anonymized crash data may be sent to Apple under their privacy policy. We may read those reports through App Store Connect for debugging purposes only.</p>
+
+<h3>Network metadata visible to the app</h3>
+<p>The app reads basic network state (which interface is active, RTT measurements, byte counters) to make routing decisions. This information is used only on-device and is never transmitted off-device by us.</p>
+
+<h2>What we do NOT do</h2>
+<ul>
+  <li>We do not log your browsing activity.</li>
+  <li>We do not log DNS queries on our servers (only the server you configure handles those).</li>
+  <li>We do not sell or share data with third parties because we do not collect any to begin with.</li>
+  <li>We do not integrate advertising or analytics SDKs.</li>
+</ul>
+
+<h2>Children's privacy</h2>
+<p>The app does not knowingly collect data from anyone, including children under 13.</p>
+
+<h2>Your rights</h2>
+<p>Since we do not collect or store your personal data on our infrastructure, there is nothing to request access to, correct, or delete from us. To delete all data the app holds locally, uninstall the app from your device.</p>
+
+<h2>Third-party services</h2>
+<p>The app does not integrate any third-party services. The only network calls the app makes are:</p>
+<ul>
+  <li>To the VPN server endpoint you configure (your choice; not ours).</li>
+  <li>Standard system services for VPN connection management, provided by Apple's iOS/macOS frameworks.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>If we ever change this policy, we will update the "Last updated" date above and post the new version at the same URL. Material changes will also be noted in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions or concerns: <a href="mailto:passconnect-support@lichi.su">passconnect-support@lichi.su</a></p>
+</body>
+</html>
